@@ -8239,7 +8239,7 @@
         </context-group>
         <target state="final">Tag</target>
       </trans-unit>
-      <trans-unit id="3928835053823658072" datatype="html">
+      <trans-unit id="3928835053823658072" datatype="html" approved="yes">
         <source>Error occurred while creating <x id="PH" equiv-text="typeName"/>.</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/common/input/tags/tags.component.ts</context>
@@ -8253,7 +8253,7 @@
           <context context-type="sourcefile">src/app/components/manage/document-attributes/management-list/management-list.component.ts</context>
           <context context-type="linenumber">233</context>
         </context-group>
-        <target state="translated">Fehler beim Erstellen von <x id="PH" equiv-text="typeName"/>.</target>
+        <target state="final">Fehler beim Erstellen von <x id="PH" equiv-text="typeName"/>.</target>
       </trans-unit>
       <trans-unit id="1400555558847223243" datatype="html" approved="yes">
         <source>Suggestion:</source>
@@ -10433,13 +10433,13 @@
         </context-group>
         <target state="final">Dokument wird geladen...</target>
       </trans-unit>
-      <trans-unit id="5352586661597019724" datatype="html">
+      <trans-unit id="5352586661597019724" datatype="html" approved="yes">
         <source>Error loading the PDF preview.</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/document-detail/document-detail.component.html</context>
           <context context-type="linenumber">517,518</context>
         </context-group>
-        <target state="translated">Fehler beim Laden der PDF-Vorschau.</target>
+        <target state="final">Fehler beim Laden der PDF-Vorschau.</target>
       </trans-unit>
       <trans-unit id="2266163016683537825" datatype="html">
         <source>of <x id="INTERPOLATION" equiv-text="{{previewNumPages()}}"/></source>
@@ -10913,13 +10913,13 @@
         </context-group>
         <target state="translated">Von der Vorlage ausgefüllte Felder werden überschrieben.</target>
       </trans-unit>
-      <trans-unit id="4647817632370627142" datatype="html">
+      <trans-unit id="4647817632370627142" datatype="html" approved="yes">
         <source>No OCR template applies to this document. Templates must match and be visible to its owner, or choose one with the button next to Run Zone OCR.</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/document-detail/document-detail.component.ts</context>
           <context context-type="linenumber">1716</context>
         </context-group>
-        <target state="translated">Für dieses Dokument ist keine OCR-Vorlage anwendbar. Vorlagen müssen für den jeweiligen Eigentümer sichtbar und passend sein; alternativ können Sie über die Schaltfläche neben "Zonen-OCR ausführen" eine Vorlage auswählen.</target>
+        <target state="final">Für dieses Dokument ist keine OCR-Vorlage anwendbar. Vorlagen müssen übereinstimmen und für den jeweiligen Eigentümer sichtbar sein. Alternativ können Sie über die Schaltfläche neben „Zonen-OCR ausführen“ eine Vorlage auswählen.</target>
       </trans-unit>
       <trans-unit id="5611262161768161179" datatype="html">
         <source>Zone OCR queued.</source>

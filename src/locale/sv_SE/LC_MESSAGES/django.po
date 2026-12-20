@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: paperless-ngx\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-17 06:33+0000\n"
-"PO-Revision-Date: 2026-12-17 06:34\n"
+"PO-Revision-Date: 2026-12-20 00:29\n"
 "Last-Translator: \n"
 "Language-Team: Swedish\n"
 "Language: sv_SE\n"
@@ -23,7 +23,7 @@ msgstr "Dokument"
 
 #: documents/filters.py:349
 msgid "Expected a date or a relative date such as \"today\" or \"in 30 days\"."
-msgstr "Ange ett datum eller ett relativt datum, till exempel ”today” (i dag) eller ”in 30 days” (om 30 dagar)."
+msgstr "Ange ett datum eller en relativ datumangivelse, till exempel ”i dag” eller ”om 30 dagar”."
 
 #: documents/filters.py:527
 msgid "Value must be valid JSON."
